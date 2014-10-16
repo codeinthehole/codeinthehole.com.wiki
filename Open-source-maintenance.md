@@ -4,7 +4,7 @@ When working on a project for the first time in ages, do the following:
 - Ensure tox runs
 - Ensure tox is running against correct version
 - Ensure travis is running against correct versions
-- Ensure `requirements.txt` is using the latest versions
+- Ensure `requirements.txt` is using the latest versions (see commands below)
 - Clean local dead branches `git branch --merged | grep -v “^*” | xargs git branch -d`
 - Clean remote dead branches (using Github)
 
