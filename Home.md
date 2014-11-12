@@ -1,1 +1,1 @@
-Welcome to the codeinthehole.com wiki!
+I use this wiki to house personal notes that I can refer people to. If anything becomes suitably interesting, I'll write it up as a blog article.
