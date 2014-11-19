@@ -20,6 +20,14 @@ Look for packages from `requirements.txt` that have updates (assumes your depend
 
     for x in `grep "^[a-zA-Z]" requirements.txt | cut -d"=" -f1`; do yolk -U $x 2>/dev/null; done
 
+Or use:
+
+    pip list --outdated
+
+Reading:
+
+- http://tech.marksblogg.com/better-python-package-management.html
+
 ### Debugging dependency conflicts
 
 Show all package dependencies:
