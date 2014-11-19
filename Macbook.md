@@ -23,6 +23,12 @@ Run:
     sudo gem update --system
     sudo gem install jekyll
 
+## NPM
+
+Run:
+
+    sudo npm install marked -g  # For generating Github-flavour markdown
+
 ## To configure
 
 - iMessages (Jabber)
