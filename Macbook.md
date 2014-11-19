@@ -33,7 +33,8 @@ Run:
 
 - iMessages (Jabber)
 - Chrome/Firefox plugins (see below)
-- iTerm (ensure terminal is 256 color / ensure option key is meta)
+- iTerm (ensure terminal is 256 color / ensure option key is meta / ensure colours
+  are visible on light background)
 
 ## Relevant articles
 
