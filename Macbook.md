@@ -2,10 +2,26 @@
 
 This is a guide to setting up a new Macbook.
 
-Use the `bootstrap.sh` script to install Homebrew and various packages and
-applications. Most of the heavy lifting is done here.
+Steps
 
-## Apps 
+1. Sign into Dropbox (via Safari). This requires also signing into PassPack and 
+   Gmail to handle the chain of 2-factor auth.
+
+2. Install Xcode from App store and accept user agreement (this is required for
+   Homebrew to compile stuff).
+
+3. Download the bootstrap script and run it.
+
+4. Sign into Dropbox and let it sync everything locally (takes a while).
+
+5. Run the dotfiles installation script
+
+6. Manually install missing apps
+
+7. Configure apps
+
+
+## Missing apps 
 
 Some apps can't be installed with Cask:
 
