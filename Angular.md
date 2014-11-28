@@ -1,6 +1,12 @@
+Misc notes:
+
+- Two-way data binding is quite cool
+- The "model" is really just the template context defined by a controller
+- There are utility functions for general programming (eg `angular.forEach`)
+
 Distinguishing features:
 
-- HTML templating
+- HTML templating 
 - Dependency injection (similar to py.test fixtures)
 - Directives (similar to Django template filters)
 
