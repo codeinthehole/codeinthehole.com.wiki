@@ -1,5 +1,6 @@
 - [Angular](Angular)
 - [AWS](AWS)
+- [Bash](Bash)
 - [Docker](Docker)
 - [Home](Home)
 - [iOS](iOS)
