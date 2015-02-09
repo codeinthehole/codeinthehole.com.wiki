@@ -24,6 +24,10 @@ Or use:
 
     pip list --outdated
 
+Or use the `pip-tools` package and:
+    
+    pip-review
+
 Reading:
 
 - http://tech.marksblogg.com/better-python-package-management.html
@@ -33,6 +37,12 @@ Reading:
 Show all package dependencies:
 
     for x in `yolk -l | awk '{print $1}'`; do yolk -d $x 2>/dev/null; done
+
+### Analysing dependencies
+
+See all packages imported:
+
+    grep -rhoP "^from \K\w+" . | sort | uniq
 
 ## Trouble-shooting
 

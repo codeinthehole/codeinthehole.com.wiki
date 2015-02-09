@@ -10,3 +10,9 @@ Useful articles:
 
 - https://launchbylunch.com/posts/2014/Jan/29/aws-tips/
 - https://wblinks.com/notes/aws-tips-i-wish-id-known-before-i-started/
+- https://www.airpair.com/aws/posts/building-a-scalable-web-app-on-amazon-web-services-p1
+
+Userdata approaches:
+
+- user-data installs from remote source (eg github)
+- no user-data (use AMI)
