@@ -6,3 +6,4 @@
 # Resources
 
 - [Test double wiki](https://github.com/testdouble/contributing-tests/wiki/) - a great resource on TDD and related topics.  
+- [`testdouble.js` docs](https://github.com/testdouble/testdouble.js/blob/master/docs/2-howto-purpose.md) - good info on use and misuse of test doubles
